@@ -9,7 +9,8 @@ In disaster areas, prompt communication is critical for timely rescue and relief
 
 # Publication
 
-The official published version can be accessed through IEEE Xplore. DOI: https://doi.org/10.1109/ICCES67310.2025.11336330
+The official published version can be accessed through IEEE Xplore.
+DOI: https://doi.org/10.1109/ICCES67310.2025.11336330
 
 # Key Highlights
 
